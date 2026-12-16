@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Hamza portfolio</title>
-<meta name="claude:search" content="A single-page personal portfolio website for a data scientist and AI engineer. Visitors read an about section, grouped skills, a work timeline, featured data science and AI projects with GitHub links, education, and a contact form for sending a message. Deep blue header band with an illustrated data pipeline, white project cards and magenta highlights. Also called a developer portfolio, personal site or online resume.">
-<meta name="description" content="Muhammad Hamza, data scientist and AI engineer in Oakville, Ontario. Python, SQL, machine learning, forecasting, dashboards and LLM applications.">
+<meta name="claude:search" content="A single-page personal portfolio website for a data scientist. Visitors read an about section, grouped skills, featured data science and AI projects with GitHub links, education, and a contact form for sending a message. Deep blue header band with an illustrated data pipeline, white project cards and magenta highlights. Also called a developer portfolio, personal site or online resume.">
+<meta name="description" content="Muhammad Hamza, data scientist in Oakville, Ontario. Python, SQL, machine learning, forecasting, dashboards and LLM applications.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,16 +17,16 @@
 <nav aria-label="Sections"><div class="in">
 <b>Muhammad Hamza</b>
 <div class="scroll">
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Work Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
 </div></div></nav>
 
 <header class="band" aria-roledescription="carousel" aria-label="Introduction and projects">
 <div class="slides" id="slides">
 <div class="page"><div class="in">
 <div>
-<p class="role">Data scientist and AI engineer</p>
+<p class="role">Data scientist</p>
 <h1>Muhammad Hamza</h1>
-<p class="lead">I turn raw data into decisions. I build the pipelines that clean and organize it, explore it to find what matters, and train models that forecast what comes next. Then I bring the results to life through clear dashboards and LLM apps that answer questions from your documents. With 3 years of Python, SQL and machine learning behind me, I take ideas all the way from messy spreadsheets to working products.</p>
+<p class="lead">Messy data in, clear answers out. I build forecasts, dashboards and AI chatbots that help teams decide faster.</p>
 <p class="where">Oakville, Ontario · Open to data science and AI roles</p>
 <div class="btns">
 <a class="btn p" href="#projects">See my projects</a>
@@ -38,66 +38,27 @@
 <div class="pic spread" id="spread"></div>
 </div></div>
 </div>
+<button type="button" id="sl-prev" class="arrow prev" aria-label="Previous slide">&#8592;</button>
+<button type="button" id="sl-next" class="arrow next" aria-label="Next slide">&#8594;</button>
 <div class="ctrl">
-<button type="button" id="sl-prev" aria-label="Previous slide">&#8592;</button>
 <div class="dots" id="sl-dots"></div>
-<button type="button" id="sl-next" aria-label="Next slide">&#8594;</button>
 <button type="button" id="sl-play" aria-pressed="false">Pause</button>
 </div>
 </header>
 
-<section id="about" class="band"><div class="in about">
-<div>
+<section id="about" class="band"><div class="in">
 <h2>About me</h2>
-<p>I'm a data scientist and AI engineer with three years of experience using Python, SQL and machine learning to analyze large datasets, build predictive models and support business decisions.</p>
-<p>I have worked on retail data with more than 80,000 records, where my analysis improved decision accuracy by 18% and my automated pipelines saved about two days of manual data preparation each week.</p>
-<p>My work covers the full cycle: cleaning and validating data in SQL, exploring it, engineering features, training and evaluating models, forecasting time series, and presenting results in Power BI and Dash. I also build data pipelines in Databricks with Spark SQL and Snowflake, and track experiments with MLflow and DVC.</p>
-<p>On the AI engineering side, I build retrieval-augmented chatbots and agentic workflows with LangChain and LangGraph, evaluate LLM outputs, and ship them as apps with FastAPI, Streamlit and Docker.</p>
-</div>
-<div class="facts">
-<div><span>Based in</span><b>Oakville, ON</b></div>
-<div><span>Work Experience</span><b>3 years</b></div>
-<div><span>Focus</span><b>Analytics, ML, LLM apps</b></div>
-<div><span>Education</span><b>MS Data Science</b></div>
-<div><span>Public projects</span><b>70+ on GitHub</b></div>
+<p class="intro">I'm a data scientist with three years of experience using Python, SQL and machine learning to analyze large datasets, build predictive models and support business decisions.</p>
+<div class="what">
+<div><h3>Analyze and forecast</h3><p>I clean and validate data in SQL, explore it, engineer features, train and evaluate models, forecast time series, and present results in Power BI and Dash.</p></div>
+<div><h3>Build data pipelines</h3><p>I build data pipelines in Databricks with Spark SQL and Snowflake.</p></div>
+<div><h3>Ship AI apps</h3><p>I build retrieval-augmented chatbots and agentic workflows with LangChain and LangGraph, evaluate LLM outputs, and ship them as apps with FastAPI, Streamlit and Docker.</p></div>
 </div>
 </div></section>
 
 <section id="skills" class="band alt"><div class="in">
 <h2>Skills</h2>
 <div class="skills" id="sk"></div>
-</div></section>
-
-<section id="experience" class="band"><div class="in">
-<h2>Work Experience</h2>
-<div class="tl">
-<article class="job">
-<div class="when">Nov 2022 to Feb 2025</div>
-<div>
-<h3>Machine Learning Engineer</h3>
-<p class="org">ITsolera · Pakistan</p>
-<ul>
-<li>Analyzed 80K+ retail records with Python, SQL and statistical modeling, improving data-driven decision accuracy by 18%.</li>
-<li>Built, trained and evaluated models with Scikit-learn and TensorFlow, using feature engineering and hyperparameter tuning to cut overfitting by 15%.</li>
-<li>Automated Python and SQL pipelines for extraction, transformation and validation, saving about 2 days of manual work per week.</li>
-<li>Managed model code and experiments in Git and GitHub for reproducible, collaborative work.</li>
-</ul>
-</div>
-</article>
-<article class="job">
-<div class="when">Feb 2022 to Nov 2022</div>
-<div>
-<h3>Web Developer Intern</h3>
-<p class="org">National Center of Artificial Intelligence · Pakistan</p>
-<ul>
-<li>Built components for Python-based web applications with HTML, CSS and JavaScript, adding features and making them easier to use.</li>
-<li>Connected frontend screens to backend logic, simplifying how data moved through the app and delivering features to project requirements.</li>
-<li>Tested and debugged code, fixing defects and refining existing functions to make the software more reliable.</li>
-<li>Used Git and GitHub for version control, keeping changes traceable and teamwork smooth during development.</li>
-</ul>
-</div>
-</article>
-</div>
 </div></section>
 
 <section id="projects" class="band alt"><div class="in">
@@ -108,12 +69,13 @@
 
 <section id="education" class="band"><div class="in">
 <h2>Education and certifications</h2>
-<div class="edu">
-<div class="ed"><div class="y">2022</div><h3>Bachelor's in Software Engineering</h3><p>Islamia College Peshawar</p></div>
-<div class="ed"><div class="y">2025</div><h3>Master's in Data Science</h3><p>Austria Fachhochschule Applied Science and Technology university</p></div>
-<div class="ed"><div class="y">2026</div><h3>Junior Data Analyst Program</h3><p>NPower Canada, Toronto</p>
-<ul id="certs"></ul></div>
-</div>
+<ol class="path">
+<li><span class="y">2022</span><div><h3>Bachelor's in Software Engineering</h3><p>Islamia College Peshawar</p></div></li>
+<li><span class="y">2025</span><div><h3>Master's in Data Science</h3><p>Austria Fachhochschule Applied Science and Technology university</p></div></li>
+<li><span class="y">2026</span><div><h3>Junior Data Analyst Program</h3><p>NPower Canada, Toronto</p></div></li>
+</ol>
+<h3 class="sub">Certifications</h3>
+<ul id="certs" class="certs"></ul>
 </div></section>
 
 <footer id="contact" class="band"><div class="in">

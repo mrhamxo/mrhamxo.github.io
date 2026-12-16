@@ -2,7 +2,16 @@
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-document.getElementById('sk').innerHTML=skills.map(([t,l])=>`<div class="sk"><h3>${esc(t)}</h3><ul class="tags">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+// One icon per skill group, in the same order as data.js
+const icons=[
+'<path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>',
+'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+'<circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="m7 7 10 4M7 17l10-4"/>',
+'<path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/>',
+'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+'<path d="M14 7a5 5 0 0 0-6 6l-5 5 3 3 5-5a5 5 0 0 0 6-6l-3 3-3-3z"/>'
+];
+document.getElementById('sk').innerHTML=skills.map(([t,l],i)=>`<div class="sk"><div class="top"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[i%icons.length]}</svg></span><h3>${esc(t)}</h3></div><ul class="tags">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
 // Project screenshot shown inside a small window frame
 const shot=(p,lazy)=>`<div class="shot"><div class="win" style="--shot:${p.bg||'#fff'}"><img src="${p.img}" alt="${esc(p.alt)}"${lazy?' loading="lazy"':''}></div></div>`;
