@@ -4,11 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Hamza portfolio</title>
-<meta name="claude:search" content="A single-page personal portfolio website for a data scientist. Visitors read an about section, grouped skills, featured data science and AI projects with GitHub links, education, and a contact form for sending a message. Deep blue header band with an illustrated data pipeline, white project cards and magenta highlights. Also called a developer portfolio, personal site or online resume.">
+<meta name="claude:search" content="A single-page personal portfolio website for a data scientist. Visitors read an about section, grouped skills, featured data science and AI projects with GitHub links, education, and a contact form for sending a message. A project slider with screenshots, a day and dark mode button and magenta highlights. Also called a developer portfolio, personal site or online resume.">
 <meta name="description" content="Muhammad Hamza, data scientist in Oakville, Ontario. Python, SQL, machine learning, forecasting, dashboards and LLM applications.">
+<link rel="canonical" href="https://mrhamxo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrhamxo.github.io/">
+<meta property="og:title" content="Muhammad Hamza – Data scientist">
+<meta property="og:description" content="Messy data in, clear answers out. Forecasts, dashboards and AI chatbots.">
+<meta property="og:image" content="https://mrhamxo.github.io/assets/projects/retail-collage.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+// Set day or dark mode before the page is drawn: the saved choice, else the device setting
+(()=>{let t;try{t=localStorage.getItem('theme')}catch{}
+document.documentElement.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})();
+</script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
@@ -19,7 +31,10 @@
 <b>Muhammad Hamza</b>
 <div class="scroll" id="links">
 <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
-</div><div class="shade" id="shade"></div></div></nav>
+</div><button type="button" id="theme" class="theme" aria-label="Switch between day and dark mode">
+<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+</button><div class="shade" id="shade"></div></div></nav>
 
 <header class="band" aria-roledescription="carousel" aria-label="Introduction and projects">
 <div class="slides" id="slides">
@@ -62,13 +77,13 @@
 <div class="skills" id="sk"></div>
 </div></section>
 
-<section id="projects" class="band alt"><div class="in">
+<section id="projects" class="band"><div class="in">
 <h2>Featured data and AI projects</h2>
 <div class="grid" id="pj"></div>
 <div class="more" id="more"><span>More on GitHub:</span></div>
 </div></section>
 
-<section id="education" class="band"><div class="in">
+<section id="education" class="band alt"><div class="in">
 <h2>Education and certifications</h2>
 <ol class="path">
 <li><span class="y">2022</span><div><h3>Bachelor's in Software Engineering</h3><p>Islamia College Peshawar</p></div></li>
@@ -80,14 +95,12 @@
 </div></section>
 
 <footer id="contact" class="band"><div class="in">
-<div>
 <h2>Let's work together</h2>
-<p>I'm looking for data science, analytics and AI engineering roles in the Greater Toronto Area or remote.</p>
-<div class="cl">
-<a href="mailto:mr.hamxa942@gmail.com"><span>Email</span><span>mr.hamxa942@gmail.com</span></a>
-<a href="https://www.linkedin.com/in/muhammad-hamza-khattak/" target="_blank" rel="noopener"><span>LinkedIn</span><span>Muhammad Hamza</span></a>
-<a href="https://github.com/mrhamxo" target="_blank" rel="noopener"><span>GitHub</span><span>Muhammad Hamza</span></a>
-</div>
+<p class="intro">I'm looking for data science, analytics and AI engineering roles in the Greater Toronto Area or remote.</p>
+<div class="reach">
+<a href="mailto:mr.hamxa942@gmail.com"><i class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></i><span><b>Email</b><small>mr.hamxa942@gmail.com</small></span></a>
+<a href="https://www.linkedin.com/in/muhammad-hamza-khattak/" target="_blank" rel="noopener"><i class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v11H4zM6 4v.5M12 20V9m0 4c1-5 8-5 8 0v7"/></svg></i><span><b>LinkedIn</b><small>Muhammad Hamza</small></span></a>
+<a href="https://github.com/mrhamxo" target="_blank" rel="noopener"><i class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></i><span><b>GitHub</b><small>Muhammad Hamza</small></span></a>
 </div>
 <form id="cf" class="cf" novalidate>
 <h3>Send me a message</h3>

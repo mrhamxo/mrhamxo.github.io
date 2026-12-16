@@ -98,3 +98,10 @@ document.getElementById('shade').addEventListener('click',()=>open(false));
 document.getElementById('links').addEventListener('click',e=>{if(e.target.closest('a'))open(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){open(false);menu.focus()}});
 }
+
+// Day and dark mode button; the choice is remembered on this device
+document.getElementById('theme').addEventListener('click',()=>{
+  const root=document.documentElement,t=root.dataset.theme==='dark'?'light':'dark';
+  root.dataset.theme=t;
+  try{localStorage.setItem('theme',t)}catch{}
+});

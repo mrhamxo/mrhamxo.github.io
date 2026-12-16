@@ -1,6 +1,6 @@
 # Muhammad Hamza – Portfolio
 
-Personal portfolio website of Muhammad Hamza, a data scientist and AI engineer based in Oakville, Ontario.
+Personal portfolio website of Muhammad Hamza, a data scientist based in Oakville, Ontario.
 
 **Live site:** https://mrhamxo.github.io
 
@@ -9,6 +9,8 @@ Personal portfolio website of Muhammad Hamza, a data scientist and AI engineer b
 - Hero slider that introduces me and then each featured project
 - About, skills, projects, education and certifications sections
 - Project cards with screenshots, highlights and links to code and live demos
+- Day and dark mode, remembered on each device
+- Slide-out menu on phones
 - Contact form powered by [Formspree](https://formspree.io)
 
 ## Featured projects
