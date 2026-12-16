@@ -17,9 +17,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
-// Set day or dark mode before the page is drawn: the saved choice, else the device setting
+// Set day or dark mode before the page is drawn: day mode unless the visitor chose dark before
 (()=>{let t;try{t=localStorage.getItem('theme')}catch{}
-document.documentElement.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})();
+document.documentElement.dataset.theme=t==='dark'?'dark':'light'})();
 </script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
