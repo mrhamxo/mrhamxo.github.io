@@ -88,3 +88,13 @@ f.addEventListener('submit',async e=>{
   btn.disabled=false
 });
 }
+
+// Phone menu that slides in from the left
+{
+const nav=document.querySelector('nav'),menu=document.getElementById('menu');
+const open=v=>{nav.classList.toggle('open',v);menu.setAttribute('aria-expanded',v)};
+menu.addEventListener('click',()=>open(!nav.classList.contains('open')));
+document.getElementById('shade').addEventListener('click',()=>open(false));
+document.getElementById('links').addEventListener('click',e=>{if(e.target.closest('a'))open(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){open(false);menu.focus()}});
+}
