@@ -215,7 +215,7 @@ nav.open .shade{display:block;position:fixed;top:69px;right:0;bottom:0;left:0;ba
 #cf-status{margin:0;font-size:15px}
 #cf-status.ok{color:light-dark(#0d7a4f,#9fe3c0)}
 #cf-status.err{color:light-dark(#b80f4d,#ffb3c9)}
-.small{margin-top:40px;text-align:center;color:var(--soft);font-size:14px}
+.copy{background:var(--alt);border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--soft);font-size:14px}
 @media(max-width:900px){.reach{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.reach a{transition:none}.reach a:hover{transform:none}}
 
